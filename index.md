@@ -22,16 +22,16 @@ The SDS colloquium is on Fridays in SDS 246 from 2:00-3:00.
 
 ### Schedule
 
-| Speaker                                                            | Title                                                                    | Date       |
-| ---                                                                | ---                                                                      | ---        |
-| [Jean-Gabriel Young](https://jgyoung.ca/)                          | Network and Graph Data Talk Series                                       | 09/18/2026 |
-| [Paul Torrey](https://as.virginia.edu/faculty-profile/paul-torrey) | AI for Astronomical Discovery through CosmicAI                           | 09/25/2026 |
-| [Alex Gates](https://alexandergates.net/)                          | When Are Pairs Enough? Networks, Groups, and the Organization of Science | 10/09/2026 |
-| [Momin Malik](https://www.mominmalik.com/)                         | Anti-positivist data science, and applications to healthcare AI          | 10/16/2026 |
-| [Chenhao Tan](https://chenhaot.com/)                               | Science in the Age of AI                                                 | 10/30/2026 |
-| [Tina Eliassi-Rad](https://eliassi.org/)                           | TBD                                                                      | 11/20/2026 |
-| [Dakota Murray](https://dakotamurray.me/)                          | TBD                                                                      | 12/04/2026 |
-| [Allison Koenecke](https://koenecke.infosci.cornell.edu/)          | TBD                                                                      | 12/11/2026 |
+| Speaker                                                            | Title                                                                       | Date       |
+| ---                                                                | ---                                                                         | ---        |
+| [Jean-Gabriel Young](https://jgyoung.ca/)                          | Network and Graph Data Talk Series                                          | 09/18/2026 |
+| [Paul Torrey](https://as.virginia.edu/faculty-profile/paul-torrey) | AI for Astronomical Discovery through CosmicAI                              | 09/25/2026 |
+| [Alex Gates](https://alexandergates.net/)                          | When Are Pairs Enough? Networks, Groups, and the Organization of Science    | 10/09/2026 |
+| [Momin Malik](https://www.mominmalik.com/)                         | Anti-positivist data science, and applications to healthcare AI             | 10/16/2026 |
+| [Chenhao Tan](https://chenhaot.com/)                               | Science in the Age of AI                                                    | 10/30/2026 |
+| [Tina Eliassi-Rad](https://eliassi.org/)                           | Beliefs in Agentic AI: From Internal Representations to Collective Behavior | 11/20/2026 |
+| [Dakota Murray](https://dakotamurray.me/)                          | TBD                                                                         | 12/04/2026 |
+| [Allison Koenecke](https://koenecke.infosci.cornell.edu/)          | TBD                                                                         | 12/11/2026 |
 
 ## Previous years
 

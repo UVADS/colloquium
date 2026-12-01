@@ -30,7 +30,7 @@ The SDS colloquium is on Fridays in SDS 246 from 2:00-3:00.
 | [Momin Malik](https://www.mominmalik.com/)                         | Anti-positivist data science, and applications to healthcare AI             | 10/16/2026 |
 | [Chenhao Tan](https://chenhaot.com/)                               | Science in the Age of AI                                                    | 10/30/2026 |
 | [Tina Eliassi-Rad](https://eliassi.org/)                           | Beliefs in Agentic AI: From Internal Representations to Collective Behavior | 11/20/2026 |
-| [Dakota Murray](https://dakotamurray.me/)                          | TBD                                                                         | 12/04/2026 |
+| [Dakota Murray](https://dakotamurray.me/)                          | Deliberation in Science                                                     | 12/04/2026 |
 | [Allison Koenecke](https://koenecke.infosci.cornell.edu/)          | TBD                                                                         | 12/11/2026 |
 
 ## Previous years

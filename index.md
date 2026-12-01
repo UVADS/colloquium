@@ -31,7 +31,7 @@ The SDS colloquium is on Fridays in SDS 246 from 2:00-3:00.
 | [Chenhao Tan](https://chenhaot.com/)                               | Science in the Age of AI                                                    | 10/30/2026 |
 | [Tina Eliassi-Rad](https://eliassi.org/)                           | Beliefs in Agentic AI: From Internal Representations to Collective Behavior | 11/20/2026 |
 | [Dakota Murray](https://dakotamurray.me/)                          | Deliberation in Science                                                     | 12/04/2026 |
-| [Allison Koenecke](https://koenecke.infosci.cornell.edu/)          | TBD                                                                         | 12/11/2026 |
+| [Allison Koenecke](https://koenecke.infosci.cornell.edu/)          | Algorithmic Decisions in the SNAP Benefits Pipeline                         | 12/11/2026 |
 
 ## Previous years
 
